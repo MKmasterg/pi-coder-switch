@@ -2,9 +2,9 @@
 
 Keep a Pi conversation open while moving its development tools between this machine and a Coder workspace. Uses the local Coder CLI and its current login. No Pi install or model credentials are required on Coder.
 
-![Pi switching from a local project to a Coder workspace and back](https://raw.githubusercontent.com/MKmasterg/pi-coder-switch/main/assets/demo.gif)
+![Pi switching from a local project to a Coder workspace and back](https://raw.githubusercontent.com/MKmasterg/pi-coder-switch/main/assets/pi-demo.gif)
 
-*Illustrated replay of a Pi session with example workspace and local directory names.*
+*Recorded in Pi with a custom status bar. The username and workspace name are anonymized.*
 
 ## Install
 
