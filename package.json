@@ -1,0 +1,50 @@
+{
+  "name": "@mkmasterg/pi-coder-switch",
+  "version": "0.1.0",
+  "description": "Switch Pi's development tools between local and Coder workspaces",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "coder"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.js"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-tui": "^1.10.0",
+    "@earendil-works/pi-coding-agent": "^1.10.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "index.js",
+    "remote.js",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "license": "MIT",
+  "author": "Saleh Mollazadeh",
+  "homepage": "https://github.com/MKmasterg/pi-coder-switch#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MKmasterg/pi-coder-switch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MKmasterg/pi-coder-switch/issues"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-tui": "1.10.0",
+    "@earendil-works/pi-coding-agent": "1.10.0"
+  }
+}
